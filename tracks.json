@@ -1,34 +1,32 @@
-
 [
   {
     "title": "Buriburi",
     "artist": "바밍타이거",
     "audio": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/Buriburi.mp3",
-    "cover": ""
+    "cover": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/covers/Buriburi.webp"
   },
   {
     "title": "Childhood Bedroom",
     "artist": "Ben Platt",
     "audio": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/Childhood%20Bedroom.mp3",
-    "cover": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/covers/childhood.webp"
+    "cover": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/covers/Childhood%20Bedroom.jpg"
   },
   {
     "title": "Human Nature",
     "artist": "Michael Jackson",
     "audio": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/Human%20Nature.mp3",
-    "cover": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/covers/human-nature.webp"
+    "cover": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/covers/Human%20Nature.webp"
   },
   {
     "title": "Over the Horizon",
     "artist": "Samsung",
     "audio": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/Over%20the%20Horizon.mp3",
-    "cover": ""
+    "cover": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/covers/over%20the%20horizon.jpg"
   },
   {
     "title": "한번 더 이별",
     "artist": "성시경",
     "audio": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/한번%20더%20이별.mp3",
-    "cover": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/covers/once-again-goodbye.webp"
+    "cover": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/covers/%ED%95%9C%EB%B2%88%20%EB%8D%94%20%EC%9D%B4%EB%B3%84.jpg"
   }
 ]
-
