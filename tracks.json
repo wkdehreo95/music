@@ -10,13 +10,13 @@
     "title": "Childhood Bedroom",
     "artist": "Ben Platt",
     "audio": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/Childhood%20Bedroom.mp3",
-    "cover": ""
+    "cover": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/covers/childhood.webp"
   },
   {
     "title": "Human Nature",
     "artist": "Michael Jackson",
     "audio": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/Human%20Nature.mp3",
-    "cover": ""
+    "cover": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/covers/human-nature.webp"
   },
   {
     "title": "Over the Horizon",
@@ -28,6 +28,7 @@
     "title": "한번 더 이별",
     "artist": "성시경",
     "audio": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/한번%20더%20이별.mp3",
-    "cover": ""
+    "cover": "https://raw.githubusercontent.com/wkdehreo95/music/refs/heads/main/covers/once-again-goodbye.webp"
   }
 ]
+
